@@ -1,6 +1,6 @@
 # Income and Expense Tracker
 
-A small Java desktop app for keeping track of money coming in and going out. I made it in an early semester of college for a project presentation we got about a week's notice for, so it does the basics and not much more.
+A small Java desktop app for keeping track of money coming in and going out. I made it in 2024, in an early semester of college, for a project presentation we got about a week's notice for, so it does the basics and not much more.
 
 ![The app window with five sample records and the balance at the bottom](docs/preview.svg)
 <sub>Drawn from the screenshot in my project report.</sub>
