@@ -1,6 +1,6 @@
 # Income and Expense Tracker
 
-A small Java desktop app for keeping track of money coming in and going out. I made it in 2024, in an early semester of college, for a project presentation we got about a week's notice for, so it does the basics and not much more.
+A small Java desktop app for keeping track of money coming in and going out. I made it in 2024, in an early semester of college, for a project presentation we got about a week notice for, so it does the basics and not much more.
 
 ![The app window with five sample records and the balance at the bottom](docs/preview.svg)
 <sub>Drawn from the screenshot in my project report.</sub>
@@ -25,6 +25,6 @@ java IncomeExpenseTracker
 
 - Records are only kept if you press **Save**. They go into `records.txt` in the same folder.
 - **Load** replaces whatever is in the table.
-- The code here isn't my original. It was rebuilt with Claude to match the screenshot in my old report.
+- The code here isn't my original one. It was rebuilt with AI help to match the screenshot in my old report.
 
 MIT license.
