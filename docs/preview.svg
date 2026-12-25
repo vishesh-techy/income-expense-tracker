@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" font-family="Arial, sans-serif" font-size="14" fill="#333">
+<rect width="720" height="440" fill="#eee" stroke="#777"/>
+<rect width="720" height="34" fill="#f6f6f6"/>
+<text x="14" y="22">Smart Income &amp; Expense Tracker</text>
+<text x="8" y="60" font-weight="bold">Income (+):</text><rect x="188" y="42" width="166" height="25" fill="#fff" stroke="#7a8a99"/>
+<text x="368" y="60" font-weight="bold">Expense (-):</text><rect x="548" y="42" width="166" height="25" fill="#fff" stroke="#7a8a99"/>
+<text x="8" y="92" font-weight="bold">Category:</text><rect x="188" y="74" width="166" height="25" fill="#fff" stroke="#7a8a99"/>
+<text x="368" y="92" font-weight="bold">Description:</text><rect x="548" y="74" width="166" height="25" fill="#fff" stroke="#7a8a99"/>
+<g stroke="#7a8a99"><rect x="1" y="112" width="718" height="24" fill="#eee"/><rect x="1" y="136" width="718" height="120" fill="#fff"/><rect x="1" y="160" width="718" height="24" fill="#b8cfe5"/><path d="M1 208H719M1 232H719M180 112V256M360 112V256M540 112V256M1 370H719"/></g>
+<text x="90" y="129" text-anchor="middle">Type</text>
+<text x="270" y="129" text-anchor="middle">Amount</text>
+<text x="450" y="129" text-anchor="middle">Category</text>
+<text x="630" y="129" text-anchor="middle">Description</text>
+<text x="6" y="153">Income</text>
+<text x="186" y="153">20000.0</text>
+<text x="366" y="153">salary</text>
+<text x="6" y="177">Expense</text>
+<text x="186" y="177">250.0</text>
+<text x="546" y="177">lunch</text>
+<text x="6" y="201">Income</text>
+<text x="186" y="201">2000.0</text>
+<text x="6" y="225">Income</text>
+<text x="186" y="225">3000.0</text>
+<text x="366" y="225">stocks</text>
+<text x="6" y="249">Expense</text>
+<text x="186" y="249">2000.0</text>
+<text x="546" y="249">shopping</text>
+<rect x="160" y="380" width="105" height="27" fill="#d5e4f2" stroke="#7a8a99"/><text x="212.5" y="398" text-anchor="middle" font-weight="bold">Add Record</text>
+<rect x="273" y="380" width="130" height="27" fill="#d5e4f2" stroke="#7a8a99"/><text x="338" y="398" text-anchor="middle" font-weight="bold">Delete Selected</text>
+<rect x="411" y="380" width="66" height="27" fill="#d5e4f2" stroke="#7a8a99"/><text x="444" y="398" text-anchor="middle" font-weight="bold">Save</text>
+<rect x="485" y="380" width="66" height="27" fill="#d5e4f2" stroke="#7a8a99"/><text x="518" y="398" text-anchor="middle" font-weight="bold">Load</text>
+<text x="360" y="428" text-anchor="middle" font-weight="bold">Balance: ₹22750.00 (Income: ₹25000.00 | Expense: ₹2250.00)</text>
+</svg>
